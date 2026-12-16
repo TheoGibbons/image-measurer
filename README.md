@@ -3,10 +3,13 @@
 A simple, browser-based tool for measuring distances and angles on images. Upload any image and start measuring with just a few clicks.
 
 
-## Demo
+## Use it
 
-[view the live demo](https://theogibbons.github.io/image-measurer/index.html)
+[theogibbons.github.io/image-measurer](https://theogibbons.github.io/image-measurer/) — measure distances and angles on an image
 
+## Repo
+
+https://github.com/TheoGibbons/image-measurer
 
 ## Features
 
